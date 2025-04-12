@@ -16,12 +16,7 @@ def replace_full_name_sentence(file_path, target_sentence, replacement_sentence,
     doc.save(output_path)
 
 # Run the function using the uploaded filename
-replace_full_name_sentence(
-    filename,
-    target text ,
-    replacement text,
-    new file name"
-)
+replace_full_name_sentence(filename,target text , replacement text, new file name)
 
 # Download the result
 files.download(new file name)
